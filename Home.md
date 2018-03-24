@@ -6,4 +6,4 @@ Reference material for deep learning
 2. [Deep Sparse Rectifier Neural Networks](http://proceedings.mlr.press/v15/glorot11a/glorot11a.pdf)
 3. [GradientBased Learning Applied to Document Recognition](http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf)
 4. [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](https://iamtrask.github.io/2015/07/27/python-network-part2/)
-5. 
+5. [How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
