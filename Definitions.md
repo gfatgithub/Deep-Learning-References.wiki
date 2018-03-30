@@ -1,0 +1,1 @@
+1. [DUMMY VARIABLE TRAP IN REGRESSION MODELS](http://www.algosome.com/articles/dummy-variable-trap-regression.html)
