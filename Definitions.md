@@ -1,1 +1,2 @@
 1. [DUMMY VARIABLE TRAP IN REGRESSION MODELS](http://www.algosome.com/articles/dummy-variable-trap-regression.html)
+2. [Feature Scaling and Normalization](http://sebastianraschka.com/Articles/2014_about_feature_scaling.html)
