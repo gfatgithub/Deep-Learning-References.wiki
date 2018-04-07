@@ -11,3 +11,4 @@ Reference material for deep learning
 7. [Introduction to Convolutional Neural Networks](http://web.stanford.edu/class/cs231a/lectures/intro_cnn.pdf)
 8. [Introduction to Convolutional Neural Networks](https://pdfs.semanticscholar.org/450c/a19932fcef1ca6d0442cbf52fec38fb9d1e5.pdf)
 9. [Understanding Convolutional Neural Networks with A Mathematical Model](https://arxiv.org/pdf/1609.04112.pdf)
+10. [Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification](https://arxiv.org/pdf/1502.01852.pdf)
