@@ -8,3 +8,5 @@ Reference material for deep learning
 4. [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](https://iamtrask.github.io/2015/07/27/python-network-part2/)
 5. [How the backpropagation algorithm works](http://neuralnetworksanddeeplearning.com/chap2.html)
 6. [Develop Your First Neural Network in Python With Keras Step-By-Step](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/)
+7. [Introduction to Convolutional Neural Networks](http://web.stanford.edu/class/cs231a/lectures/intro_cnn.pdf)
+8. [Introduction to Convolutional Neural Networks](https://pdfs.semanticscholar.org/450c/a19932fcef1ca6d0442cbf52fec38fb9d1e5.pdf)
