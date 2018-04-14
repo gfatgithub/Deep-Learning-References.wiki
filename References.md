@@ -16,3 +16,4 @@ Reference material for deep learning
 12. [The 9 Deep Learning Papers You Need To Know About (Understanding CNNs Part 3)](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
 13. [Neural Networks for Machine Learning](https://www.coursera.org/learn/neural-networks#)
 14. [The softmax output function [Neural Networks for Machine Learning]](https://www.youtube.com/watch?v=mlaLLQofmR8)
+15. [A Friendly Introduction to Cross-Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/)
