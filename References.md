@@ -14,3 +14,5 @@ Reference material for deep learning
 10. [Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification](https://arxiv.org/pdf/1502.01852.pdf)
 11. [Evaluation of Pooling Operations in Convolutional Architectures for Object Recognition](http://ais.uni-bonn.de/papers/icann2010_maxpool.pdf)
 12. [The 9 Deep Learning Papers You Need To Know About (Understanding CNNs Part 3)](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
+13. [Neural Networks for Machine Learning](https://www.coursera.org/learn/neural-networks#)
+14. [The softmax output function [Neural Networks for Machine Learning]](https://www.youtube.com/watch?v=mlaLLQofmR8)
