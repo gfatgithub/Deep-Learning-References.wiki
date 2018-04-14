@@ -17,3 +17,4 @@ Reference material for deep learning
 13. [Neural Networks for Machine Learning](https://www.coursera.org/learn/neural-networks#)
 14. [The softmax output function [Neural Networks for Machine Learning]](https://www.youtube.com/watch?v=mlaLLQofmR8)
 15. [A Friendly Introduction to Cross-Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/)
+16. [How to implement a neural network Intermezzo 2](http://peterroelants.github.io/posts/neural_network_implementation_intermezzo02/)
